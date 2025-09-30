@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolão da Champions League</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Bolão da Champions League</h1>
+
+    <div class="input-group">
+      <input type="text" id="nomeAmigo" placeholder="Nome do Amigo">
+      <button onclick="adicionarAmigo()">Adicionar Amigo</button>
+    </div>
+
+    <hr>
+
+    <h2>Adicionar Jogo</h2>
+    <div class="input-group">
+      <select id="rodada">
+        <option value="0">Rodada 1</option>
+        <option value="1">Rodada 2</option>
+        <option value="2">Rodada 3</option>
+        <option value="3">Rodada 4</option>
+        <option value="4">Rodada 5</option>
+        <option value="5">Rodada 6</option>
+        <option value="6">Rodada 7</option>
+        <option value="7">Rodada 8</option>
+      </select>
+      <input type="text" id="time1" placeholder="Time 1">
+      <input type="text" id="time2" placeholder="Time 2">
+      <button onclick="adicionarJogo()">Adicionar Jogo</button>
+    </div>
+
+    <div class="buttons-bar">
+      <button onclick="calcularPontos()">Calcular Pontos</button>
+      <button onclick="backupClassificacao()">Backup Classificação</button>
+      <button onclick="importarBackup()">Importar Backup</button>
+      <button onclick="limparJogosEPalpites()">Limpar Placares</button>
+      <button onclick="removerJogosMantendoClassificacao()">Remover Jogos</button>
+    </div>
+
+    <div id="tabelaJogosContainer"></div>
+
+    <hr>
+
+    <h2>Classificação</h2>
+    <table id="tabelaClassificacao">
+      <thead>
+        <tr><th>Posição</th><th>Nome</th><th>Pontos</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <hr>
+    <h2>Apostas Extras</h2>
+
+    <h3>Artilheiro e Campeão</h3>
+    <table id="tabelaArtilheiroCampeao">
+      <thead>
+        <tr><th>Nome</th><th>Artilheiro</th><th>Campeão</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="input-group">
+      <input type="text" id="artilheiroReal" placeholder="Artilheiro Real">
+      <input type="text" id="campeaoReal" placeholder="Campeão Real">
+      <button onclick="validarArtilheiroCampeao()">Validar Artilheiro/Campeão</button>
+    </div>
+
+    <h3>Top 8 Times</h3>
+    <table id="tabelaTop8">
+      <thead>
+        <tr><th>Nome</th><th>Top 8 Escolhidos</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="input-group">
+      <input type="text" id="top8Real" placeholder="Times Top 8 (separados por vírgula)">
+      <button onclick="validarTop8()">Validar Top 8</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
